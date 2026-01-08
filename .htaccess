@@ -1,0 +1,15 @@
+# Redirect index.html to index.php
+Redirect 301 /sgc/index.html /sgc/index.php
+
+# Or use rewrite rule
+RewriteEngine On
+RewriteRule ^index\.html$ index.php [L,R=301]
+
+# Disable directory listing
+Options -Indexes
+
+# Protect sensitive files
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|inc|bak)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>

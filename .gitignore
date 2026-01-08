@@ -1,0 +1,17 @@
+# Ignore config secrets
+config/db.php
+
+# Ignore uploads
+uploads/*
+!uploads/.htaccess
+
+# Ignore logs
+*.log
+
+# Ignore temp
+/tmp
+.cache
+
+# Ignore system files
+.DS_Store
+Thumbs.db
